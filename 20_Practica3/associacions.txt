@@ -1,0 +1,17 @@
+nomId;correuAssociacio;siglesTitulacions;carrecsMembres
+Inteligencia Artificial;ia@urv.cat;extern-ETSE,GEI,GESST,BioGEI;Sofia Garcia,David Torres,Carles Perez
+Quimica Organica;quimicaorg@urv.cat;extern-ETSE,BioGEI,GEB,GEI,DG GEB-GESST,GESST;Arnau Rodriguez,Matias Perez,Maria Garcia
+Electronica;electronica@urv.cat;BioGEI,GESST,GEB;Sergi Torres,Sergi Romero,Maria Fernandez
+Fisica Teorica;fisicateorica@urv.cat;GEB,BioGEI,GEI,extern-ETSE,DG GEB-GESST,GESST;Alvaro Saez,Roberto Garcia,David Garcia
+Ciberseguretat;ciberseguretat@urv.cat;extern-ETSE,GESST;Maria Martinez,Carla Sanchez,Maria Gomez
+Robotica;robotica@urv.cat;BioGEI,GEI,DG GEB-GESST;Ferran Alvarez,Noa Sanchez,Sergi Fernandez
+Mecatronica;mecatronica@urv.cat;GESST,DG GEB-GESST,GEI,GEB,BioGEI,extern-ETSE;Joana Lopez,Laura Sanchez,Joan Martinez
+Enginyeria de Software;engsoftware@urv.cat;GEB,BioGEI,DG GEB-GESST,GEI;Adrian Medrano,Albert Perez,Pere Torres
+Programacio;programacio@urv.cat;GEB,extern-ETSE,GESST,BioGEI,DG GEB-GESST,GEI;Sofia Martinez,Marta Ramirez,Marc Ruiz
+Bioinformatica;bioinformatica@urv.cat;GEB,GEI;Joan Fernandez,Sergi Perez,Joan Perez
+Automatitzacio Industrial;automatitzacio@urv.cat;GEB,extern-ETSE,DG GEB-GESST;Laura Torres,Carles Gonzalez,Marta Fernandez
+Matematiques Aplicades;matematiques@urv.cat;DG GEB-GESST,GEB;Alex Sanchez,Arnau Llort,Anna Romero
+Disseny Grafic;dissenygraf@urv.cat;extern-ETSE,GEB,BioGEI,GEI,GESST,DG GEB-GESST;Ana de la Torre,Montse Galvez,Maria Garcia
+Robotica;robotica@urv.cat;GESST,GEB,DG GEB-GESST,extern-ETSE;Jorge Domingo,Ferran Alvarez,Carla Romero
+Telecomunicacions;telecomunicacions@urv.cat;GEI,extern-ETSE,GESST,DG GEB-GESST,BioGEI,GEB;Aitana Domingo,Anna Torres,Sergi Fernandez
+Enginyeria Biomedica;engbiomedica@urv.cat;GESST,GEI,GEB;Sofia Gonzalez,Lara Perez,Marc Vidal

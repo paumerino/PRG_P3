@@ -1,0 +1,52 @@
+accio;codi;titol;responsable;associacions;data;vegadesOfert;esVigent;costCreacio;membresXerrada;nAssistents;valoracions
+Demostracio;FIS100;Demostracio de Fisica Teorica;Maria Gonzalez;Inteligencia Artificial,Ciberseguretat,Electronica;28-12-2024;37;true;249;NULL;NULL;NULL
+Xerrades;FIS101;Xerrades de Fisica Teorica;Maria Gonzalez;Fisica Teorica,Mecatronica,Enginyeria Biomedica;27-01-2023;NULL;NULL;NULL;Maria Gonzalez,Joana Lopez,Sofia Gonzalez;20;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8
+Demostracio;CIB102;Demostracio de Ciberseguretat;Anna Martinez;Ciberseguretat;20-09-2024;53;false;472;NULL;NULL;NULL
+Demostracio;BIO103;Demostracio de Bioinformatica;Aitana Domingo;Bioinformatica,Electronica,Telecomunicacions;09-11-2022;93;true;317;NULL;NULL;NULL
+Demostracio;SOF104;Demostracio d'Enginyeria de Software;Alex Gonzalez;Enginyeria de Software;28-12-2011;78;false;457;NULL;NULL;NULL
+Xerrades;PRO105;Xerrades de Programacio;Sofia Gonzalez;Programacio,Enginyeria Biomedica;07-01-2017;NULL;NULL;NULL;Sofia Gonzalez,Sofia Martinez;30;7,8,9,6,7,8,9,7,8,9,7,8,9,7,8,9,7,8,9,7,8,9,7,8,9,7,8,9,7,8
+Xerrades;QUI106;Xerrades de Quimica Organica;Maria Sanchez;Quimica Organica,Mecatronica;28-02-2021;NULL;NULL;NULL;Maria Sanchez,Joana Lopez;25;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8,7,8,7,8,7
+Demostracio;ROB107;Demostracio de Robotica;Marta Martinez;Robotica;04-08-2025;39;true;109;NULL;NULL;NULL
+Xerrades;CIB108;Xerrades de Ciberseguretat;Carles Gonzalez;Ciberseguretat,Enginyeria Biomedica;30-12-2020;NULL;NULL;NULL;Carles Gonzalez,Sofia Gonzalez;15;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7
+Demostracio;IA109;Demostracio d'Inteligencia Artificial;Sergi Torres;Inteligencia Artificial,Electronica,Telecomunicacions;30-07-2023;26;false;198;NULL;NULL;NULL
+Demostracio;CIB110;Demostracio de Ciberseguretat;Anna Martinez;Ciberseguretat;22-07-2002;48;true;263;NULL;NULL;NULL
+Demostracio;BIO111;Demostracio de Bioinformatica;Asuncion Lopez;Bioinformatica;07-05-2014;81;false;104;NULL;NULL;NULL
+Demostracio;PRO112;Demostracio de Programacio;Sofia Martinez;Programacio,Mecatronica;05-01-2020;5;true;459;NULL;NULL;NULL
+Demostracio;DIS113;Demostracio de Disseny Grafic;Anna Lopez;Disseny Grafic;06-07-2010;72;false;155;NULL;NULL;NULL
+Demostracio;SOF114;Demostracio d'Enginyeria de Software;Aitana Domingo;Enginyeria de Software,Telecomunicacions;28-09-2015;52;false;389;NULL;NULL;NULL
+Demostracio;FIS115;Demostracio de Fisica Teorica;Maria Sanchez;Fisica Teorica;08-09-2015;96;true;184;NULL;NULL;NULL
+Xerrades;SOF116;Xerrades d'Enginyeria de Software;Alex Gonzalez;Enginyeria de Software;21-03-2015;NULL;NULL;NULL;Alex Gonzalez,Adrian Medrano;40;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8
+Xerrades;IA117;Xerrades d'Inteligencia Artificial;Marta Gonzalez;Inteligencia Artificial,Telecomunicacions;24-05-2024;NULL;NULL;NULL;Marta Gonzalez,Jorge Domingo,Anna Torres;35;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8
+Xerrades;BIO118;Xerrades de Bioinformatica;Marta Ramirez;Bioinformatica,Electronica,Mecatronica;15-12-2022;NULL;NULL;NULL;Marta Ramirez,Sergi Torres,Laura Sanchez;45;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8
+Demostracio;ROB119;Demostracio de Robotica;Marc Vidal;Robotica,Enginyeria Biomedica;03-11-2023;25;false;421;NULL;NULL;NULL
+Demostracio;IA120;Demostracio d'Inteligencia Artificial;Sofia Garcia;Inteligencia Artificial;26-08-2020;96;false;110;NULL;NULL;NULL
+Demostracio;QUI121;Demostracio de Quimica Organica;Laura Sanchez;Quimica Organica,Mecatronica;15-05-2022;15;true;466;NULL;NULL;NULL
+Xerrades;BIO122;Xerrades de Bioinformatica;Manuel Garcia;Bioinformatica,Telecomunicacions;19-10-2024;NULL;NULL;NULL;Manuel Garcia,Anna Torres;50;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8,7,8
+Demostracio;PRO123;Demostracio de Programacio;Maria Perez;Programacio;04-10-2014;46;true;388;NULL;NULL;NULL
+Xerrades;QUI124;Xerrades de Quimica Organica;Pere Sanchez;Quimica Organica;01-12-2024;NULL;NULL;NULL;Pere Sanchez,Maria Sanchez;20;8,7,9,6,8,7,8,9,7,8,6,7,8,9,7,8,7,8,7,8
+Demostracio;FIS125;Demostracio de Fisica Teorica;Carlota Perez;Fisica Teorica,Electronica,Telecomunicacions;12-03-2015;72;false;174;NULL;NULL;NULL
+Xerrades;BIO126;Xerrades de Bioinformatica;Pau Gonzalez;Bioinformatica,Mecatronica;23-03-2024;NULL;NULL;NULL;Pau Gonzalez,Laura Sanchez;9;4,7,6,5,9,6,3,6,7
+Xerrades;MAT127;Xerrades de Matematiques Aplicades;Alex Sanchez;Matematiques Aplicades,Enginyeria Biomedica;09-11-2021;NULL;NULL;NULL;Alex Sanchez,Marc Vidal;15;5,9,8,7,6,5,7,6,8,4,3,7,9,8,7
+Demostracio;CIB128;Demostracio de Ciberseguretat;Blanca Garcia;Ciberseguretat;08-11-2004;34;true;169;NULL;NULL;NULL
+Demostracio;FIS129;Demostracio de Fisica Teorica;Joan Martinez;Fisica Teorica,Mecatronica,Telecomunicacions;20-06-2023;41;false;266;NULL;NULL;NULL
+Demostracio;CIB130;Demostracio de Ciberseguretat;Sergi Romero;Ciberseguretat,Electronica;12-09-2021;65;true;153;NULL;NULL;NULL
+Xerrades;FIS131;Xerrades de Fisica Teorica;Laura Perez;Fisica Teorica;04-01-2019;NULL;NULL;NULL;Laura Perez;20;8,9,10,7,6,5,9,8,7,6,5,9,10,7,6,8,9,8,7,10
+Xerrades;QUI132;Xerrades de Quimica Organica;Sofia Rodriguez;Quimica Organica,Enginyeria Biomedica;09-07-2022;NULL;NULL;NULL;Sofia Rodriguez,Maria Garcia,Lara Perez;15;7,6,8,5,4,3,9,8,7,6,5,8,9,7,6
+Xerrades;IA133;Xerrades d'Inteligencia Artificial;Nora Ramos;Inteligencia Artificial,Mecatronica;14-11-2023;NULL;NULL;NULL;Nora Ramos,Joan Martinez;10;8,7,8,9,8,7,6,5,9,8
+Demostracio;IA134;Demostracio d'Inteligencia Artificial;Jorge Domingo;Inteligencia Artificial,Electronica;21-09-2024;92;false;323;NULL;NULL;NULL
+Xerrades;CIB135;Xerrades de Ciberseguretat;Carles Gonzalez;Ciberseguretat;19-01-2024;NULL;NULL;NULL;Carles Gonzalez,Blanca Garcia;40;8,7,8,9,10,9,8,7,8,7,8,6,5,7,9,10,8,7,6,7,8,9,8,7,6,7,9,10,8,7,9,8,7,9,8,7,9,8,7,10
+Demostracio;IA136;Demostracio d'Inteligencia Artificial;Marta Martinez;Inteligencia Artificial,Telecomunicacions;10-03-2004;33;true;343;NULL;NULL;NULL
+Xerrades;BIO137;Xerrades de Bioinformatica;Anna Torres;Bioinformatica,Mecatronica;04-06-2024;NULL;NULL;NULL;Anna Torres,Joan Martinez;50;8,7,8,9,10,9,8,7,8,6,5,8,7,9,8,6,7,8,7,6,5,7,9,8,7,6,7,8,9,8,7,6,7,9,10,9,8,6,7,9,8,7,6,7,8,9,8,10
+Xerrades;ROB138;Xerrades de Robotica;Anna Torres;Robotica,Electronica,Telecomunicacions;08-04-2023;NULL;NULL;NULL;Anna Torres,Sergi Romero;6;5,8,9,7,5,6
+Xerrades;PRO139;Xerrades de Programacio;Marta Ramirez;Programacio;08-12-2015;NULL;NULL;NULL;Marta Ramirez;14;6,5,8,7,9,8,7,6,8,5,4,3,6,9
+Xerrades;CIB140;Xerrades de Ciberseguretat;Carles Gonzalez;Ciberseguretat;19-03-2015;NULL;NULL;NULL;Carles Gonzalez;18;7,8,9,8,5,6,4,3,7,8,9,7,6,5,4,6,8,7
+Demostracio;IA141;Demostracio d'Inteligencia Artificial;Nuria Gimenez;Inteligencia Artificial,Mecatronica;04-11-2021;63;false;161;NULL;NULL;NULL
+Demostracio;MAT142;Demostracio de Matematiques Aplicades;Pere Sanchez;Matematiques Aplicades;08-08-2024;312;true;312;NULL;NULL;NULL
+Xerrades;QUI143;Xerrades de Quimica Organica;Sofia Rodriguez;Quimica Organica,Electronica;27-05-2024;NULL;NULL;NULL;Sofia Rodriguez,Maria Fernandez;6;8,7,6,9,8,7
+Xerrades;ROB144;Xerrades de Robotica;Laura Torres;Robotica;23-05-2024;NULL;NULL;NULL;Laura Torres,Elia Lopez;10;6,5,4,7,9,8,7,6,5,7
+Demostracio;SOF145;Demostracio d'Enginyeria de Software;Aleix Perez;Enginyeria de Software;04-11-2013;29;false;360;NULL;NULL;NULL
+Demostracio;CIB146;Demostracio de Ciberseguretat;Carles Gonzalez;Ciberseguretat;10-09-2020;100;true;110;NULL;NULL;NULL
+Xerrades;QUI147;Xerrades de Quimica Organica;Nerea Gomez;Quimica Organica;27-10-2024;NULL;NULL;NULL;Nerea Gomez,Lucia Sanchez;13;6,7,8,9,7,6,5,4,7,8,9,8,7
+Xerrades;DIS148;Xerrades de Disseny Grafic;Montse Galvez;Disseny Grafic,Electronica;15-06-2022;NULL;NULL;NULL;Montse Galvez,Maria Fernandez;11;7,6,8,7,9,8,7,6,5,7,8
+Xerrades;PRO149;Xerrades de Programacio;Maria Perez;Programacio;15-10-2015;NULL;NULL;NULL;Maria Perez,Sofia Martinez;20;6,7,8,9,8,7,6,5,6,7,9,8,7,6,5,4,6,5,8,7
+Xerrades;QUI150;Xerrades de Quimica Organica;Sergi Fernandez;Quimica Organica,Telecomunicacions;11-07-2022;NULL;NULL;NULL;Sergi Fernandez,Sofia Rodriguez;12;4,8,7,9,8,9,8,7,6,8,7,9

@@ -1,0 +1,133 @@
+rol;alies;correuMembre;nomAssociacio;siglesEnsenyament;anys;numDespatx;nomDep;dataAlta;dataBaixa;graduat
+professor;anna sanchez;annasanchez@urv.cat;Electronica;NULL;NULL;792;DEEEA;21-03-2023;NULL;NULL
+professor;anna sanchez;annasanchez@urv.cat;Quimica Organica;NULL;NULL;792;DEEEA;21-03-2023;NULL;NULL
+alumne;laura perez;lauraperez@estudiants.urv.cat;Fisica Teorica;DG GEB-GESST;1;NULL;NULL;12-09-2007;11-05-2019;false
+professor;maria sanchez;mariasanchez@urv.cat;Quimica Organica;NULL;NULL;276;DEEEA;10-12-2012;NULL;NULL
+alumne;marta martinez;martamartinez@estudiants.urv.cat;Robotica;GEB;3;NULL;NULL;02-09-2000;NULL;false
+professor;anna garcia;annagarcia@urv.cat;Automatitzacio Industrial;NULL;NULL;901;DEIM;19-11-2005;NULL;NULL
+professor;laura ramirez;lauraramirez@urv.cat;Mecatronica;NULL;NULL;584;DEEEA;04-08-2022;NULL;NULL
+alumne;carles gonzalez;carlesgonzalez@estudiants.urv.cat;Enginyeria Biomedica;BioGEI;1;NULL;NULL;18-09-2014;10-05-2024;false
+alumne;sofia gonzalez;sofiagonzalez@estudiants.urv.cat;Enginyeria Biomedica;GESST;1;NULL;NULL;22-04-2002;NULL;false
+professor;anna lopez;annalopez@urv.cat;Fisica Teorica;NULL;NULL;993;DEEEA;28-01-2010;11-10-2012;NULL
+alumne;laura gonzalez;lauragonzalez@estudiants.urv.cat;Ciberseguretat;BioGEI;9;NULL;NULL;06-11-2001;NULL;true
+professor;anna martinez;annamartinez@urv.cat;Ciberseguretat;NULL;NULL;112;DEIM;27-03-2001;30-11-2008;NULL
+alumne;laura torres;lauratorres@estudiants.urv.cat;Robotica;GEB;2;NULL;NULL;18-05-2002;NULL;false
+professor;laura ramirez;lauraramirez@urv.cat;Robotica;NULL;NULL;584;DEEEA;25-06-2010;08-10-2013;NULL
+alumne;pere garcia;peregarcia@estudiants.urv.cat;Electronica;BioGEI;2;NULL;NULL;31-10-2002;24-03-2016;false
+professor;maria torres;mariatorres@urv.cat;Electronica;NULL;NULL;825;DEEEA;20-06-2004;12-10-2008;NULL
+alumne;nuria gimenez;nuriagimenez@estudiants.urv.cat;Inteligencia Artificial;extern-ETSE;7;NULL;NULL;02-07-2016;NULL;true
+professor;pere sanchez;peresanchez@urv.cat;Quimica Organica;NULL;NULL;177;DEEEA;21-01-2024;NULL;NULL
+alumne;alex sanchez;alexsanchez@estudiants.urv.cat;Matematiques Aplicades;GEB;3;NULL;NULL;26-03-2020;NULL;false
+professor;alex gonzalez;alexgonzalez@urv.cat;Enginyeria de Software;NULL;NULL;711;DEIM;30-01-2009;16-02-2017;NULL
+alumne;david gonzalez;davidgonzalez@estudiants.urv.cat;Fisica Teorica;GEB;2;NULL;NULL;14-07-2014;NULL;false
+professor;david fernandez;davidfernandez@urv.cat;Automatitzacio Industrial;NULL;NULL;870;DEIM;14-02-2023;21-02-2024;NULL
+alumne;maria perez;mariaperez@estudiants.urv.cat;Programacio;GEI;8;NULL;NULL;17-11-2011;09-05-2017;true
+professor;marta ramirez;martaramirez@urv.cat;Bioinformatica;NULL;NULL;987;DEEEA;12-01-2019;NULL;NULL
+professor;carles rodriguez;carlesrodriguez@urv.cat;Fisica Teorica;NULL;NULL;553;DEIM;08-04-2003;26-07-2018;NULL
+professor;anna gonzalez;annagonzalez@urv.cat;Quimica Organica;NULL;NULL;221;DEEEA;25-05-2013;30-12-2018;NULL
+alumne;david torres;davidtorres@estudiants.urv.cat;Inteligencia Artificial;BioGEI;2;NULL;NULL;21-10-2010;NULL;false
+professor;joan garcia;joangarcia@urv.cat;Fisica Teorica;NULL;NULL;200;DEEEA;01-03-2015;NULL;NULL
+alumne;david garcia;davidgarcia@estudiants.urv.cat;Fisica Teorica;GESST;3;NULL;NULL;24-07-2021;NULL;false
+professor;pere sanchez;peresanchez@urv.cat;Matematiques Aplicades;NULL;NULL;177;DEEEA;02-07-2011;14-05-2013;NULL
+alumne;asuncion lopez;asuncionlopez@estudiants.urv.cat;Bioinformatica;extern-ETSE;2;NULL;NULL;14-04-2012;28-06-2018;false
+professor;elia lopez;elialopez@urv.cat;Robotica;NULL;NULL;574;DEIM;19-05-2002;NULL;NULL
+alumne;pere garcia;peregarcia@estudiants.urv.cat;Fisica Teorica;BioGEI;2;NULL;NULL;29-06-2023;NULL;false
+professor;anna perez;annaperez@urv.cat;Enginyeria de Software;NULL;NULL;272;DEIM;09-07-2019;07-02-2024;NULL
+alumne;carles perez;carlesperez@estudiants.urv.cat;Electronica;GEB;2;NULL;NULL;30-12-2005;NULL;false
+professor;marta gonzalez;martagonzalez@urv.cat;Inteligencia Artificial;NULL;NULL;944;DEEEA;12-08-2015;NULL;NULL
+alumne;lua fernandez;luafernandez@estudiants.urv.cat;Automatitzacio Industrial;DG GEB-GESST;2;NULL;NULL;21-04-2017;NULL;false
+professor;anna torres;annatorres@urv.cat;Bioinformatica;NULL;NULL;398;DEIM;19-09-2023;NULL;NULL
+alumne;sofia martinez;sofiamartinez@estudiants.urv.cat;Programacio;DG GEB-GESST;1;NULL;NULL;06-03-2015;17-05-2021;false
+professor;sofia rodriguez;sofiarodriguez@urv.cat;Quimica Organica;NULL;NULL;804;DEIM;25-04-2021;NULL;NULL
+alumne;joan lopez;joanlopez@estudiants.urv.cat;Fisica Teorica;GEI;1;NULL;NULL;06-11-2006;20-07-2020;false
+professor;aitana lopez;aitanalopez@urv.cat;Programacio;NULL;NULL;792;DEEEA;21-03-2023;NULL;NULL
+alumne;pau perez;pauperez@estudiants.urv.cat;Fisica Teorica;DG GEB-GESST;1;NULL;NULL;12-09-2009;11-05-2014;false
+professor;maria sanchez;mariasanchez@urv.cat;Fisica Teorica;NULL;NULL;276;DEEEA;08-10-2012;NULL;NULL
+alumne;marta martinez;martamartinez@estudiants.urv.cat;Bioinformatica;GEB;3;NULL;NULL;22-09-2000;NULL;false
+professor;anna garcia;annagarcia@urv.cat;Programacio;NULL;NULL;901;DEIM;19-11-2008;NULL;NULL
+alumne;carles gonzalez;carlesgonzalez@estudiants.urv.cat;Ciberseguretat;BioGEI;1;NULL;NULL;18-09-2014;10-05-2024;false
+professor;maria gonzalez;mariagonzalez@urv.cat;Fisica Teorica;NULL;NULL;452;DEEEA;12-04-2021;NULL;NULL
+alumne;marta perez;martaperez@estudiants.urv.cat;Enginyeria Biomedica;GESST;1;NULL;NULL;22-04-2002;NULL;false
+professor;anna lopez;annalopez@urv.cat;Disseny Grafic;NULL;NULL;993;DEEEA;28-01-2010;11-10-2012;NULL
+alumne;montse galvez;montsegalvez@estudiants.urv.cat;Disseny Grafic;BioGEI;3;NULL;NULL;06-11-2001;NULL;false
+professor;anna martinez;annamartinez@urv.cat;Disseny Grafic;NULL;NULL;112;DEIM;27-03-2001;30-11-2008;NULL
+alumne;laura torres;lauratorres@estudiants.urv.cat;Automatitzacio Industrial;GEB;2;NULL;NULL;18-05-2002;NULL;false
+professor;marina ferrer;marinaferrer@urv.cat;Robotica;NULL;NULL;399;DEIM;25-06-2008;08-10-2013;NULL
+alumne;adrian medrano;adrianmedrano@estudiants.urv.cat;Fisica Teorica;BioGEI;3;NULL;NULL;01-10-2002;NULL;true
+professor;elena torres;elenatorres@urv.cat;Electronica;NULL;NULL;825;DEEEA;20-06-2004;12-10-2008;NULL
+alumne;sofia garcia;sofiagarcia@estudiants.urv.cat;Inteligencia Artificial;extern-ETSE;3;NULL;NULL;02-07-2016;NULL;false
+professor;lucia sanchez;luciasanchez@urv.cat;Quimica Organica;NULL;NULL;177;DEEEA;21-01-2024;NULL;NULL
+professor;alex de la torre;alexdelatorre@urv.cat;Enginyeria de Software;NULL;NULL;711;DEIM;30-01-2009;16-02-2017;NULL
+alumne;noa sanchez;noasanchez@estudiants.urv.cat;Robotica;GESST;2;NULL;NULL;29-08-2010;NULL;false
+alumne;pablo garcia;pablogarcia@estudiants.urv.cat;Electronica;GEI;3;NULL;NULL;29-10-2013;NULL;false
+alumne;oriol garcia;oriolgarcia@estudiants.urv.cat;Fisica Teorica;GESST;3;NULL;NULL;24-07-2021;NULL;false
+alumne;mia lopez;mialopez@estudiants.urv.cat;Bioinformatica;extern-ETSE;2;NULL;NULL;14-04-2012;28-06-2018;false
+alumne;adrian medrano;adrianmedrano@estudiants.urv.cat;Enginyeria de Software;BioGEI;3;NULL;NULL;29-06-2023;NULL;false
+alumne;carles perez;carlesperez@estudiants.urv.cat;Inteligencia Artificia;GEB;2;NULL;NULL;30-12-2005;NULL;false
+professor;nora ramos;noraramos@urv.cat;Inteligencia Artificial;NULL;NULL;944;DEEEA;12-08-2015;NULL;NULL
+alumne;marta fernandez;martafernandez@estudiants.urv.cat;Automatitzacio Industrial;DG GEB-GESST;2;NULL;NULL;21-04-2017;NULL;false
+alumne;carlota perez;carlotaperez@estudiants.urv.cat;Fisica Teorica;GEI;1;NULL;NULL;06-11-2006;20-07-2020;false
+professor;anna sanchez;annasanchez@urv.cat;Robotica;NULL;NULL;792;DEEEA;21-03-2023;NULL;NULL
+alumne;ferran alvarez;ferranalvarez@estudiants.urv.cat;Robotica;DG GEB-GESST;1;NULL;NULL;12-09-2012;NULL;false
+professor;nerea gomez;nereagomez@urv.cat;Quimica Organica;NULL;NULL;276;DEEEA;10-03-2022;NULL;NULL
+alumne;marta martinez;martamartinez@estudiants.urv.cat;Inteligencia Artificial;GEB;3;NULL;NULL;02-09-2000;NULL;false
+professor;lara ramirez;lararamirez@urv.cat;Mecatronica;NULL;NULL;584;DEEEA;04-08-2022;NULL;NULL
+alumne;ines gonzalez;inesgonzalez@estudiants.urv.cat;Automatitzacio Industrial;BioGEI;7;NULL;NULL;18-09-2014;10-05-2024;true
+alumne;ricardo gomez;ricardogomez@estudiants.urv.cat;Enginyeria Biomedica;GESST;1;NULL;NULL;22-04-2002;NULL;false
+professor;emma lopez;emmalopez@urv.cat;Bioinformatica;NULL;NULL;993;DEEEA;28-01-2010;11-10-2012;NULL
+alumne;laura gonzalez;lauragonzalez@estudiants.urv.cat;Disseny Grafic;BioGEI;9;NULL;NULL;06-11-2001;NULL;true
+professor;anna martinez;annamartinez@urv.cat;Automatitzacio Industrial;NULL;NULL;112;DEIM;27-03-2001;30-11-2008;NULL
+alumne;laura torres;lauratorres@estudiants.urv.cat;Fisica Teorica;GEB;2;NULL;NULL;18-05-2002;NULL;false
+professor;lara ramirez;lararamirez@urv.cat;Robotica;NULL;NULL;584;DEIM;25-06-2008;08-10-2013;NULL
+alumne;marcos garcia;marcosgarcia@estudiants.urv.cat;Electronic;BioGEI;2;NULL;NULL;31-10-2002;24-03-2016;false
+professor;mia torres;miatorres@urv.cat;Electronica;NULL;NULL;825;DEEEA;20-06-2004;12-10-2008;NULL
+alumne;arnau llort;arnaullort@estudiants.urv.cat;Matematiques Aplicades;GEB;9;NULL;NULL;26-03-2020;NULL;true
+alumne;pere gomez;peregomez@estudiants.urv.cat;Robotica;GESST;2;NULL;NULL;29-08-2014;08-02-2024;false
+alumne;marta lopez;martalopez@estudiants.urv.cat;Bioinformatica;extern-ETSE;8;NULL;NULL;14-04-2012;28-06-2018;true
+professor;mauro ruiz;mauroruiz@urv.cat;Robotica;NULL;NULL;574;DEIM;19-05-2002;NULL;NULL
+alumne;roberto garcia;robertogarcia@estudiants.urv.cat;Fisica Teorica;BioGEI;3;NULL;NULL;29-06-2023;NULL;false
+professor;aleix perez;aleixperez@urv.cat;Enginyeria de Software;NULL;NULL;272;DEIM;09-07-2012;07-02-2014;NULL
+professor;manuel garcia;manuelgarcia@urv.cat;Bioinformatica;NULL;NULL;398;DEIM;19-09-2023;NULL;NULL
+alumne;alvaro saez;alvarosaez@estudiants.urv.cat;Fisica Teorica;GEI;1;NULL;NULL;06-11-2006;NULL;false
+professor;paco ramirez;pacoramirez@urv.cat;Electronica;NULL;NULL;792;DEEEA;21-03-2023;NULL;NULL
+alumne;laura gomez;lauragomez@estudiants.urv.cat;Quimica Organica;DG GEB-GESST;1;NULL;NULL;12-09-2003;11-05-2005;false
+professor;maria sanchez;mariasanchez@urv.cat;Electronica;NULL;NULL;276;DEEEA;03-12-2012;NULL;NULL
+alumne;jorge domingo;jorgedomingo@estudiants.urv.cat;Robotica;DG GEB-GESST;3;NULL;NULL;30-09-2014;NULL;true
+professor;anna garcia;annagarcia@urv.cat;Inteligencia Artificial;NULL;NULL;901;DEIM;19-11-2005;NULL;NULL
+alumne;jorge domingo;jorgedomingo@estudiants.urv.cat;Programacio;DG GEB-GESST;3;NULL;NULL;28-07-2007;21-09-2024;false
+professor;marc ramirez;marcramirez@urv.cat;Mecatronica;NULL;NULL;399;DEIM;04-08-2022;NULL;NULL
+alumne;carles gonzalez;carlesgonzalez@estudiants.urv.cat;Automatitzacio Industrial;BioGEI;1;NULL;NULL;18-09-2014;10-05-2024;false
+professor;pau gonzalez;paugonzalez@urv.cat;Bioinformatica;NULL;NULL;452;DEEEA;12-04-2021;NULL;NULL
+alumne;ana de la torre;anadelatorre@estudiants.urv.cat;Enginyeria Biomedica;BioGEI;3;NULL;NULL;22-04-2002;NULL;false
+professor;anna lopez;annalopez@urv.cat;Bioinformatica;NULL;NULL;993;DEEEA;28-01-2010;11-10-2015;NULL
+alumne;ana de la torre;anadelatorre@estudiants.urv.cat;Disseny Grafic;BioGEI;3;NULL;NULL;06-11-2001;NULL;false
+professor;blanca garcia;blancagarcia@urv.cat;Ciberseguretat;NULL;NULL;112;DEIM;27-03-2001;30-11-2008;NULL
+professor;marc ramirez;marcramirez@urv.cat;Robotica;NULL;NULL;399;DEIM;25-06-2020;08-10-2023;NULL
+alumne;marcos garcia;marcosgarcia@estudiants.urv.cat;Fisica Teorica;BioGEI;2;NULL;NULL;31-10-2002;24-03-2016;false
+professor;susana torres;susanatorres@urv.cat;Electronica;NULL;NULL;825;DEEEA;20-06-2004;12-10-2008;NULL
+alumne;arnau rodriguez;arnaurodrigez@estudiants.urv.cat;Quimica Organica;GEI;3;NULL;NULL;30-05-2018;NULL;false
+alumne;matias perez;matiasperez@estudiants.urv.cat;Quimica Organica;GEI;3;NULL;NULL;22-03-2019;NULL;false
+alumne;maria garcia;mariagarcia@estudiants.urv.cat;Quimica Organica;BioGEI;3;NULL;NULL;30-02-2018;NULL;false
+alumne;sergi torres;sergitorres@estudiants.urv.cat;Electronica;GESST;7;NULL;NULL;04-07-2018;NULL;true
+alumne;sergi romero;sergiromero@estudiants.urv.cat;Electronica;GEI;2;NULL;NULL;01-09-2019;NULL;false
+alumne;maria fernandez;mariafernandez@estudiants.urv.cat;Electronica;GESST;4;NULL;NULL;26-02-2021;NULL;false
+alumne;maria martinez;mariamartinez@estudiants.urv.cat;Ciberseguretat;GESST;3;NULL;NULL;08-12-2023;NULL;false
+alumne;carla sanchez;carlasanchez@estudiants.urv.cat;Ciberseguretat;GESST;2;NULL;NULL;01-01-2024;NULL;false
+alumne;maria gomez;mariagomez@estudiants.urv.cat;Ciberseguretat;GESST;5;NULL;NULL;08-12-2020;NULL;false
+alumne;sergi fernandez;sergifernandez@estudiants.urv.cat;Robotica;GEB;2;NULL;NULL;12-05-2007;NULL;false
+alumne;joana lopez;joanalopez@estudiants.urv.cat;Mecatronica;GESST;4;NULL;NULL;12-09-2020;NULL;false
+alumne;laura sanchez;laurasanchez@estudiants.urv.cat;Mecatronica;GEB;4;NULL;NULL;12-03-2021;NULL;false
+alumne;joan martinez;joanmartinez@estudiants.urv.cat;Mecatronica;GEI;4;NULL;NULL;20-05-2022;NULL;false
+alumne;albert perez;albertperez@estudiants.urv.cat;Enginyeria de Software;DG GEB-GESST;1;NULL;NULL;09-09-2024;NULL;false
+alumne;pere torres;peretorres@estudiants.urv.cat;Enginyeria de Software;DG GEB-GESST;3;NULL;NULL;01-09-2022;NULL;false
+alumne;marc ruiz;marcruiz@estudiants.urv.cat;Programacio;extern-ETSE;3;NULL;NULL;23-09-2020;NULL;false
+alumne;joan fernandez;joanfernandez@estudiants.urv.cat;Bioinformatica;GEB;9;NULL;NULL;21-06-2009;NULL;true
+alumne;sergi perez;sergiperez@estudiants.urv.cat;Bioinformatica;GEB;7;NULL;NULL;22-06-2010;NULL;true
+alumne;joan perez;joanperez@estudiants.urv.cat;Bioinformatica;GEI;3;NULL;NULL;25-06-2011;NULL;false
+alumne;anna romero;annaromero@estudiants.urv.cat;Matematiques Aplicades;GEB;2;NULL;NULL;18-07-2024;NULL;false
+alumne;maria garcia;mariagarcia@estudiants.urv.cat;Disseny Grafic;BioGei;3;NULL;NULL;19-06-2019;NULL;false
+alumne;carla romero;carlaromero@estudiants.urv.cat;Robotica;GEB;5;NULL;NULL;12-07-2019;NULL;false
+alumne;aitana domingo;aitanadomingo@estudiants.urv.cat;Telecomunicacions;extern-ETSE;4;NULL;NULL;12-09-2009;NULL;false
+alumne;sergi fernandez;sergifernandez@estudiants.urv.cat;Telecomunicacions;GEB;2;NULL;NULL;12-09-2012;NULL;false
+alumne;lara perez;laraperez@estudiants.urv.cat;Enginyeria Biomedica;GEI;4;NULL;NULL;30-09-2019;NULL;false
+alumne;marc vidal;marcvidal@estudiants.urv.cat;Enginyeria Biomedica;GEB;6;NULL;NULL;12-07-2002;NULL;true
